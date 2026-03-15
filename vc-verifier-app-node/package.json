@@ -11,22 +11,22 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@decentralized-identity/ion-tools": "^1.0.3",
-    "@sphereon/did-auth-siop": "^0.3.0-unstable.2",
+    "@decentralized-identity/ion-tools": "^1.1.4",
+    "@sphereon/did-auth-siop": "^0.20.1",
     "base64url": "^3.0.1",
     "debug": "^4.3.4",
-    "did-jwt": "^6.11.0",
+    "did-jwt": "^8.0.18",
     "did-resolver": "4.0.0",
-    "jose": "^4.11.2",
+    "jose": "^4.15.9",
     "key-did-resolver": "2.1.2",
     "web-did-resolver": "2.0.20",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "dotenv": "^16.0.3"
   },
   "devDependencies": {
-    "copy-webpack-plugin": "^11.0.0",
-    "webpack": "^5.75.0",
+    "copy-webpack-plugin": "^14.0.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^5.0.1",
-    "webpack-dev-server": "^4.11.1"
+    "webpack-dev-server": "^5.2.1"
   }
 }
